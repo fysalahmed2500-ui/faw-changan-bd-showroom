@@ -1,0 +1,6 @@
+{
+  "name": "Opus Motors — FAW & Changan AI Showroom",
+  "description": "Customer-facing FAW & Changan digital AI showroom in Bangladesh with BDT pricing, discount offers, EMI calculator, and interactive 360-degree vehicle studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
